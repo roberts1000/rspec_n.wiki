@@ -2,4 +2,4 @@
 
 ## Usage
 
-1. [Usage](../wiki/usage)
+1. [Use rspec_n](../wiki/use-rspec_n)
