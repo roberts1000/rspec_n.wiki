@@ -1,6 +1,6 @@
 This article explains how to use rspec_n.
 
-### Considerations
+## Considerations
 
 #### Automatic Command Selection
 
@@ -23,7 +23,7 @@ rspec_n inspects files in your project and determines the best way to start RSpe
     1. Since `db:schema:load` is used to prepare the test database, projects must have a correct `schema.rb` or `structure.sql`.
 1. By default, rspec_n tries to ensure an empty database **before each run** so it does not load seed files. If your test suite depends on seeded data, or other special setup, you will need to specify the exact command that rspec_n uses to invoke each run. See the [Use a Custom Command to Start RSpec](#Use-a-Custom-Command-to-Start-RSpec) section for more info.
 
-### Basic Usage
+## Basic Usage
 
 The simplest way to run rspec_n is to give it a positive integer which tells it how many times to run RSpec:
 
