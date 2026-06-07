@@ -2,7 +2,7 @@
 
 ## Usage
 
-1. [Use rspec_n](../wiki/use-rspec_n)
+1. [Usage Guide](../wiki/usage-guide)
 
 ## Development
 
