@@ -2,7 +2,9 @@
 
 Install dependencies:
 
-    $ bin/setup
+```bash
+bin/setup
+```
 
 That's it!
 
@@ -10,13 +12,20 @@ That's it!
 
 Run the automated test suite with:
 
-    $ rspec
+```bash
+rspec
+```
 
 ## Start a Console
 
-Choose one of the following to start a console with the gem loaded:
+To start a pry console:
 
 ```bash
-$ bin/console  # for Pry
-$ rake console # for IRB
+bin/console
+```
+
+To start an IRB console:
+
+```bash
+rake console
 ```
